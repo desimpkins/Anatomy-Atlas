@@ -11,12 +11,13 @@ Explore the full skeleton and 146 selectable structures in an offline 3D viewer.
 3. Select **Hip extension** and press **Play**. Use the slider to examine a pose. **Stop** restores the previous view.
 4. Under **Stretch**, select **Show stretch** for a technique. Read the setup instructions as well. The animation focuses on joint motion and can omit hands, support surfaces, towels and other aids.
 5. Under **Massage**, select **Show contact**. The white ring indicates a suggested area on the muscle surface. The gold arrow and moving white dot show travel along the surface or light inward contact for a hold. The animation resets between strokes. Rotate to see the direction from another angle.
+6. Under **Strengthen**, choose **Show exercise** to preview a movement. Read the written instructions for equipment, resistance and supports. Small motions can represent gentle holds.
 
 ## What the illustrations mean
 
 This educational model uses one adult anatomy and a selection of structures. Some entries represent groups, individual heads, fascia or tendons. Layer groupings, fibre patterns and joint paths are illustrative. A reference pose may be shared across related muscles. The model does not calculate tissue strain, force, pressure or a safe range of motion.
 
-The 146 entries offer 221 action selections, 419 stretch or mobility selections and 339 contact demonstrations per side. These counts include shared techniques. The software checks whether demonstrations load and move. They have not been clinically validated.
+The 146 entries offer 221 action selections, 419 stretch or mobility selections, 339 contact demonstrations and 390 exercise selections per side. These counts include shared techniques. The software checks whether demonstrations load and move. They have not been clinically validated.
 
 **Use the guides for general education only.** The contact marker can indicate a nearby superficial muscle when the selected structure lies deep. It is not a diagnostic point. Avoid pressure on joints, bones, nerves, blood vessels, the throat, eye area or injured tissue. Do not massage an unusually hot, swollen or painful limb. Seek urgent medical advice for a possible blood clot. Stop for pain, tingling, numbness or dizziness. Ask a qualified clinician about symptoms, injury, surgery or individual restrictions. See [NHS blood clot guidance](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/) and [NCCIH massage safety](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know).
 
@@ -40,6 +41,18 @@ Descriptions in [muscles.js](./atlas-source/muscles.js), [extended.txt](./atlas-
 | Shoulder and upper limb | [Pectoral region](https://teachmeanatomy.info/upper-limb/muscles/pectoral-region/) · [Shoulder](https://teachmeanatomy.info/upper-limb/muscles/shoulder/intrinsic/) · [Upper arm](https://teachmeanatomy.info/upper-limb/muscles/upper-arm/) · [Anterior forearm](https://teachmeanatomy.info/upper-limb/muscles/anterior-forearm/) · [Posterior forearm](https://teachmeanatomy.info/upper-limb/muscles/posterior-forearm/) · [Hand](https://teachmeanatomy.info/upper-limb/muscles/hand/) |
 | Hip and thigh | [Glutes and hip rotators](https://teachmeanatomy.info/lower-limb/muscles/gluteal-region/) · [Hamstrings](https://teachmeanatomy.info/lower-limb/muscles/thigh/hamstrings/) · [Medial thigh](https://teachmeanatomy.info/lower-limb/muscles/thigh/medial-compartment/) · [Anterior thigh](https://teachmeanatomy.info/lower-limb/muscles/thigh/anterior-compartment/) · [Kenhub on the iliotibial tract](https://www.kenhub.com/en/library/anatomy/iliotibial-band) |
 | Lower leg and foot | [Posterior leg](https://teachmeanatomy.info/lower-limb/muscles/leg/posterior-compartment/) · [Anterior leg](https://teachmeanatomy.info/lower-limb/muscles/leg/anterior-compartment/) · [Lateral leg](https://teachmeanatomy.info/lower-limb/muscles/leg/lateral-compartment/) · [Foot](https://teachmeanatomy.info/lower-limb/muscles/foot/) |
+
+### Strengthening exercises
+
+[Exercise instructions and motion settings](./atlas-source/strength.js) pair three options with each of 130 entries. Exercises are shared across muscles that work together. Some entries show regional training, including calf exercises for the Achilles tendon. The other 16 entries cover facial, eyelid, jaw and swallowing structures and offer guidance on individual assessment. The groupings, wording and simplified poses are original educational interpretations of the following resources. No single source validates every pairing or pose.
+
+| Topic | References |
+| --- | --- |
+| Standing strength, hips and trunk | [NHS strength exercises](https://www.nhs.uk/live-well/exercise/strength-exercises/) · [Cambridge University Hospitals hip exercises](https://www.cuh.nhs.uk/patient-information/hip-strengthening-exercises/) · [Worcestershire Acute Hospitals core stability](https://www.worcsacute.nhs.uk/~documents/documents/patient-information-leaflets-a-z/core-stability-1-physiotherapy//?layout=file) |
+| Neck and shoulder control | [St George’s neck exercises](https://www.stgeorges.nhs.uk/wp-content/uploads/2023/09/PHY_NPA.pdf) · [NHS Scotland shoulder rehabilitation](https://rightdecisions.scot.nhs.uk/media/alqcguhk/shoulder-rehabilitation-exercises.pdf) |
+| Forearm, wrist and hand | [Royal United Hospitals Bath wrist exercises](https://ruh.nhs.uk/patients/patient_information/HTH024_Wrist_Exercises.pdf) · [Guy’s and St Thomas’ therapeutic putty](https://www.guysandstthomas.nhs.uk/health-information/therapeutic-putty-exercises-hand-and-finger-strength) |
+| Foot and ankle | [Cambridge University Hospitals ankle exercises](https://www.cuh.nhs.uk/patient-information/caring-for-your-ankle-injury/) |
+| Individual assessment and precautions | [NHS jaw guidance](https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/) · [Royal Berkshire swallowing exercises](https://www.royalberkshire.nhs.uk/media/k32d0dh1/masako-swallow-exercise-base-of-tongue-strengthening-_feb26.pdf) · [NHS Bell’s palsy](https://www.nhs.uk/conditions/bells-palsy/) · [NHS stroke symptoms](https://www.nhs.uk/conditions/stroke/symptoms/) |
 
 ### Stretch, mobility and contact guidance
 

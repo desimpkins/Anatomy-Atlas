@@ -1,5 +1,6 @@
 import actions from './actions.js'
 import {createRig,title} from './rig.js'
+import {strengthGuide,strengthOptions,strengthHTML} from './strength.js'
 import {stretchGuide} from './stretches.js'
 import {massageGuide} from './massage.js'
 import {careHTML,methods} from './care.js'
@@ -266,6 +267,7 @@ function play(study=null){
   const key=$('#action').value
   const entry=actions[chosen.k]
   const rig=!study?createRig(key,chosen,parts,sites[chosen.k]):
+   study.strength?strengthGuide(study.index,chosen,parts,sites[chosen.k]):
    study.massage?massageGuide(entry.care,study.index,chosen,parts):
    stretchGuide(study.name,entry,chosen,parts,sites[chosen.k])
   player={previous,part:chosen,rig,phase:0,study}
@@ -275,7 +277,7 @@ function play(study=null){
    $('#action').hidden=true
    $('#guide').hidden=false
    $('#guide').textContent=study.name
-   $('#cue').textContent=study.massage?rig.region+' · '+rig.instruction:'Study the joint movement. Use the written steps for supports and hand placement.'
+   $('#cue').textContent=study.strength?'Movement preview · Read the steps for equipment, resistance and support.':study.massage?rig.region+' · '+rig.instruction:'Study the joint movement. Use the written steps for supports and hand placement.'
    $('#cue').hidden=false
    study.button.classList.add('on')
   }
@@ -311,7 +313,7 @@ function mountStudy(box){
   player.phase=player.study?.massage?t:Math.acos(1-2*t)/(2*Math.PI)
   seek(t)
  }
- for(const name of ['Attachments','Stretch','Massage']){
+ for(const name of ['Attachments','Stretch','Massage','Strengthen']){
   const b=button('.tabs',name,name,()=>{
    stopMotion()
    $('aside').scrollTop=0
@@ -319,17 +321,17 @@ function mountStudy(box){
    $('#anatomy').hidden=name!=='Attachments'
    $('#care').hidden=name==='Attachments'
    if(name!=='Attachments'){
-    const massage=name==='Massage'
-    $('#care').innerHTML=careHTML(care,massage)
-    const labels=methods(care,massage)
+    const massage=name==='Massage',strength=name==='Strengthen'
+    $('#care').innerHTML=strength?strengthHTML(chosen.k):careHTML(care,massage)
+    const labels=strength?strengthOptions(chosen.k).list.map(item=>item.label):methods(care,massage)
     document.querySelectorAll('#care li').forEach((li,index)=>{
      const b=document.createElement('button')
-     b.textContent=massage?'Show contact':'Show stretch'
+     b.textContent=strength?'Show exercise':massage?'Show contact':'Show stretch'
      b.className='showGuide border'
      b.setAttribute('aria-label',b.textContent+' · '+labels[index])
      b.onclick=()=>{
       stopMotion()
-      play({index,massage,name:labels[index],button:b})
+      play({index,massage,strength,name:labels[index],button:b})
       $('aside').scrollTop=0
      }
      li.append(b)

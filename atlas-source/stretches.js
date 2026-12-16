@@ -121,12 +121,36 @@ function joints(p){
   const angles=a=>a?[a[0],s*(a[1]||0),s*(a[2]||0)]:[]
   const hip=body.clone().multiply(turn([s*.084,.01,.858],angles(leg)))
   const knee=hip.clone().multiply(turn([s*.084,.025,.431],[side==='a'?p.knee:p.otherKnee]))
-  const ankle=knee.clone().multiply(turn([s*.076,.035,.077],[side==='a'?p.ankle:0]))
+  const ankle=knee.clone().multiply(turn([s*.076,.035,.077],[side==='a'?p.ankle:p.otherAnkle]))
   const blade=trunk.clone().multiply(turn([s*.018,-.046,1.399],[0,s*(p.shrug||0),-s*(p.reach||0)*9]))
   const shoulder=blade.clone().multiply(turn([s*.169,.024,1.383],angles(arm)))
   const elbow=shoulder.clone().multiply(turn([s*.218,.036,1.102],p.across?[0,s*(e||0)]:p.prayer?[-(e||0),s*36]:[-(e||0)]))
   const wrist=elbow.clone().multiply(turn([s*.263,-.018,.854],[p.wrist||0]))
   map[side]={hip,knee,ankle,blade,shoulder,elbow,wrist}
+ }
+ // For weight-bearing drills, translate the chain so the stance foot
+ // stays planted. A bridge also keeps the shoulders on the mat.
+ if(p.anchor){
+  const fixed=V(.076,p.anchor==='toes'?-.084:.035,p.anchor==='toes'?.016:.077)
+  const offset=fixed.clone().sub(fixed.clone().applyMatrix4(map.a.ankle))
+  const shift=I().makeTranslation(...offset.toArray())
+  for(const mat of [body,trunk,head,...Object.values(map.a),...Object.values(map.b)])mat.premultiply(shift)
+ }
+ if(p.bridge){
+  const supine=turn([0,.01,.858],[-90])
+  const shoulders=V(0,.07,1.37)
+  const shift=I().makeTranslation(...shoulders.clone().applyMatrix4(supine).sub(shoulders.applyMatrix4(body)).toArray())
+  for(const mat of [body,trunk,head,...Object.values(map.a),...Object.values(map.b)])mat.premultiply(shift)
+  for(const [part,s] of [['a',1],['b',-1]]){
+   const root=V(s*.084,.01,.858).applyMatrix4(body)
+   const ankle=V(s*.076,.035,.077),goal=V(s*.076,-.49,.815)
+   const [hip,knee]=solve(root,V(s*.084,.025,.431).sub(V(s*.084,.01,.858)).add(root),
+    ankle.clone().sub(V(s*.084,.01,.858)).add(root),goal,V(0,0,1))
+   const align=I().makeTranslation(...root.clone().sub(V(s*.084,.01,.858)).toArray())
+   map[part].hip=hip.multiply(align)
+   map[part].knee=knee.multiply(align)
+   map[part].ankle=I().makeTranslation(...goal.sub(ankle).toArray())
+  }
  }
  if(p.figure){
   const goal=V(-.09,-.095,.503).applyMatrix4(map.b.hip)
@@ -193,7 +217,11 @@ export function stretchGuide(name,action,selected,parts,sites){
   rig.pose=t=>pose(start+(end-start)*t)
   return rig
  }
- const base=posture(name,key,0),sign=selected.left?1:-1
+ return bodyGuide(t=>posture(name,key,t),selected,parts)
+}
+
+export function bodyGuide(postureAt,selected,parts){
+ const base=postureAt(0),sign=selected.left?1:-1
  const center=V(...base.frame),direction=V(...base.view).normalize()
  center.x*=sign;direction.x*=sign
  const original=parts.map(p=>p.visible)
@@ -217,7 +245,7 @@ export function stretchGuide(name,action,selected,parts,sites){
  selected.add(xray)
  const a=V(),b=V()
  return {center,direction,span:base.frame[3],pose(t){
-  const pose=posture(name,key,t),m=joints(pose)
+  const pose=postureAt(t),m=joints(pose)
   for(const [p,type,side] of bones){
    p.matrix.copy(m[type]||m[side][type])
    if(sign<0)p.matrix.premultiply(mirror).multiply(mirror)

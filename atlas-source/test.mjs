@@ -48,6 +48,9 @@ async function guide(tab,method,filename){
  await p.click('#stop')
  assert(await p.locator('#sites').isVisible())
 }
+await guide('Strengthen',0,'bridge')
+await guide('Strengthen',1,'rise')
+await guide('Strengthen',2,'backLift')
 await guide('Stretch',0,'knee-hug')
 await guide('Stretch',1,'cross')
 await guide('Stretch',2,'hinge')
@@ -81,14 +84,19 @@ if(await p.locator('#views .on').count())throw Error('rotation')
 await p.click('#plus');await p.click('#fit')
 await p.click('#reset');await p.setViewportSize({width:390,height:844});await snap('phone')
 await demo('mobile');await guide('Massage',0,'mobile-contact');await guide('Stretch',0,'mobile-stretch')
+await guide('Strengthen',0,'mobile-bridge')
+await p.setViewportSize({width:320,height:700})
+assert(await p.locator('.tabs').evaluate(el=>el.scrollWidth<=el.clientWidth))
+await p.setViewportSize({width:390,height:844})
 const total=await p.locator('#list button').count()
 assert.equal(total,146)
 for(let id=0;id<total;id++){
  const ok=await p.evaluate(id=>{
  const row=document.querySelectorAll('#list button')[id]
  row.click()
- for(const tab of ['Stretch','Massage']){
+ for(const tab of ['Stretch','Massage','Strengthen']){
   document.querySelector('.tabs [title="'+tab+'"]').click()
+  if(tab==='Strengthen'&&document.querySelectorAll('#care .showGuide').length!==(id>=113&&id<=128?0:3))return false
   if(!document.querySelector('#care .advice')?.textContent.trim())return false
  }
  document.querySelector('.tabs button').click()

@@ -1,3 +1,4 @@
+import {strengthOptions,strengthGuide} from './strength.js'
 import {stretchGuide} from './stretches.js'
 import * as T from 'three'
 import {readFileSync} from 'node:fs'
@@ -39,13 +40,23 @@ for(const part of parts.filter(p=>p.k>=0)){
  }
 }
 console.log(count,'massage diagrams checked')
+for(const strength of [false,true]){
 let runs=0
 for(const part of parts.filter(p=>p.k>=0)){
  const entry=actions[part.k]
- for(const name of methods(entry.care,false)){
+ const {list,note}=strengthOptions(part.k)
+ if(strength){
+  const expected=part.k>=113&&part.k<=128?0:3
+  assert.equal(list.length,expected)
+  assert.equal(new Set(list.map(item=>item.label)).size,expected)
+  assert(expected||note.length>30)
+ }
+ const names=strength?list.map(item=>item.label):methods(entry.care,false)
+ for(const [index,name] of names.entries()){
   const rest=part.geometry
-  const demo=stretchGuide(name,entry,part,parts,sites[part.k])
+  const demo=strength?strengthGuide(index,part,parts,sites[part.k]):stretchGuide(name,entry,part,parts,sites[part.k])
   demo.pose(0)
+  scene.updateMatrixWorld(true)
   const initial=part.geometry.attributes.position.array.slice()
   const bonePose=parts.map(p=>p.matrix.clone())
   demo.pose(.5);demo.pose(1)
@@ -60,4 +71,5 @@ for(const part of parts.filter(p=>p.k>=0)){
   runs++
  }
 }
-console.log(runs,'stretch demos checked')
+console.log(runs,strength?'strength':'stretch','demos checked')
+}

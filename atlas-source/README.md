@@ -28,14 +28,16 @@ Choose a movement in the action menu. Play isolates the selected side with its s
 
 The 146 entries include 221 selectable demonstrations. Shared clips illustrate joint actions, not independent activation, clinical range of motion or a biomechanics simulation. Joint centres and excursions are approximations. Soft-tissue movements, fascial tension, swallowing, breathing and facial actions are schematic. Only representative actions are animated. Some shared structures remain simplified or omitted.
 
-Stretch and Massage each show regional options. Direct techniques are omitted for sensitive or inaccessible structures. General comfort suggestions do not replace assessment or a rehabilitation programme. See the information dialog for sources.
+Stretch, Massage and Strengthen show regional options. Direct techniques are omitted for sensitive or inaccessible structures. General comfort suggestions do not replace assessment or a rehabilitation programme. See the information dialog for sources.
 
 Run `node rig.test.mjs` for numeric animation and restoration checks on both sides. Run `node test.mjs` for browser tests, including playback and the care tabs. The action definitions in actions.js use the same IDs as the anatomy data. rig.js defines the example movements and mesh deformation, markers.js updates attachment overlays, and care.js holds the regional guides.
 
 
 ## Care demonstrations
 
-Choose **Stretch** or **Massage** and then the button under a technique. The slider and playback controls operate on that study. Stop returns to the last atlas view. The guide hides attachment colours to keep them distinct from the contact symbol. The gold arrow shows the path of light contact, and the white dot travels in that direction. For a hold it approaches the surface. Do not copy the speed or infer force from the marker. The written instructions supply the setup and supporting objects.
+Choose **Stretch**, **Massage** or **Strengthen** and then the button under a technique. The slider and playback controls operate on that study. Stop returns to the last atlas view. The guide hides attachment colours to keep them distinct from the contact symbol. The gold arrow shows the path of light contact, and the white dot travels in that direction. For a hold it approaches the surface. Do not copy the speed or infer force from the marker. The written instructions supply the setup and supporting objects.
+
+The exercise catalogue in `strength.js` maps each structure ID to three movements or a clinical guidance message. Whole-body exercises use the shared pose system in `stretches.js`. Local movements use the action rig.
 
 Run `node care.test.mjs` for the left and right guide checks. The motion presets in stretches.js are illustrative. The target zones in massage.js use surface intersections with the listed model meshes. Both sides share the same underlying technique descriptions.
 
