@@ -1,0 +1,68 @@
+Anatomy Atlas licensing notice
+
+This distribution contains separately licensed components. The component terms
+also apply when the components are packaged in the offline HTML file.
+
+1. Anatomy Atlas Noncommercial Licence 1.0 (custom)
+
+For the independently authored software, original instructions and documentation
+of Anatomy Atlas, the rights holders grant you a worldwide, royalty-free,
+non-exclusive licence to use, run, copy, study, modify and redistribute these
+materials for noncommercial purposes, subject to the following conditions.
+
+Keep this notice with all copies or substantial portions, credit Anatomy Atlas,
+identify material changes and retain separate third-party notices. You may
+share your modifications under these same terms. You must not offer broader
+rights to the original material than you received.
+
+Commercial use requires separate, prior written permission from the relevant
+rights holders. This includes selling or licensing the covered material for
+payment, monetising access, serving ads or using the material in a paid product,
+paid service, commercial training or another activity intended to generate
+income or commercial advantage. Without that permission the licence grants
+no such rights. To request permission, open a commercial licensing issue
+in the original Anatomy Atlas repository describing the intended use.
+A request or lack of reply does not grant permission.
+
+These permissions end upon breach. All rights not granted are reserved. This
+licence does not restrict public domain material, facts, rights under applicable
+law, or anyone's rights under the separate licences below. No trademark,
+endorsement or patent rights are granted.
+
+To the extent permitted by applicable law, the covered material is provided
+as is, without warranties, including as to accuracy, fitness, merchantability
+or noninfringement. To the extent permitted by law, the rights holders and
+contributors are not liable for losses arising from use of the material.
+
+2. Anatomy data and adaptations
+
+The adapted model, anatomical surface data, derived landmark data and other
+material adapted from Z-Anatomy are distributed under Creative Commons
+Attribution-ShareAlike 4.0 International, including their embedded copies.
+https://creativecommons.org/licenses/by-sa/4.0/legalcode.en
+
+This applies to mesh.bin, mesh.json, sites.json, sites.txt, extended.txt,
+extra.json, muscles.js and any portions of other files derived from that
+material, including model-derived coordinates. Commercial reuse of this
+material is permitted under its own terms. No noncommercial restriction in
+section 1 applies to these components. The data are available separately
+from the software. Preserve the attribution, notices and change history,
+and share adaptations under the applicable ShareAlike terms.
+
+Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0
+Gauthier Kervyn and the Z-Anatomy contributors
+https://github.com/Z-Anatomy/Models-of-human-anatomy
+BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan
+Original model by Kousaku Okubo
+https://creativecommons.org/licenses/by-sa/2.1/jp/
+
+Changes include selection, regrouping, triangulation, quantisation, mirroring,
+recolouring, attachment mapping and motion visualisation. The upstream creators
+do not endorse these changes. See README.md for the source and limitations.
+
+3. Third-party software
+
+Three.js, including OrbitControls, is distributed under its MIT licence,
+reproduced in THIRD_PARTY_NOTICES.txt and the offline HTML. Section 1 does
+not restrict use of Three.js. Build and test dependencies are obtained
+separately under their own licences.

@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "three": "^0.180.0"
+  },
+  "name": "anatomy-atlas",
+  "private": true,
+  "license": "SEE LICENSE IN ../LICENSE",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node rig.test.mjs && node care.test.mjs",
+    "test:browser": "node test.mjs"
+  }
+}

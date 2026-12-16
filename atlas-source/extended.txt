@@ -1,0 +1,113 @@
+# region | layer | preferred view (0 back, 1 side, 2 front) | display name | source components | origins | insertions | origin text | insertion text
+Upper back|0|0|Trapezius|Ascending part of trapezius+Transverse part of trapezius+Descending part of trapezius|Ascending part of trapezius.e;4 76 1460;5 103 1368;5 110 1271;4 83 1135|Ascending part of trapezius.o;Transverse part of trapezius.o;Descending part of trapezius.o|Occiput, nuchal ligament and spinous processes from C7 to T12.|Outer third of the clavicle, acromion and scapular spine.
+Upper back|1|0|Rhomboid major||3 91 1410;4 108 1341|e|Spinous processes of T2–T5.|Medial scapular border from the spine to the inferior angle.
+Upper back|1|0|Rhomboid minor||3 74 1452;4 82 1429|e|Lower nuchal ligament and spinous processes of C7–T1.|Medial scapular border at the root of the spine.
+Upper back|1|0|Levator scapulae||o|e|Transverse processes of C1–C4.|Medial scapular border between the superior angle and the spine.
+Upper back|1|0|Serratus posterior superior||5 78 1454;4 94 1403|e|Nuchal ligament and spinous processes around C7–T3.|Upper borders of ribs 2–5 near their angles.
+Lower back|1|0|Serratus posterior inferior||5 78 1113;6 67 1035|e|Lower thoracic and upper lumbar spinous processes via thoracolumbar fascia.|Lower borders of ribs 9–12 near their angles.
+Upper back|2|0|Thoracic multifidus|Multifidus thoracis|24 66 1158;29 87 1259;34 75 1355|4 91 1211;5 100 1325;5 83 1419|Thoracic transverse processes.|Spinous processes two to four levels higher.
+Upper back|2|0|Iliocostalis thoracis||77 75 1158@1Eleventh rib.l;95 89 1225@1Ninth rib.l|65 39 1428;91 76 1362|Angles of the lower six ribs.|Angles of the upper six ribs and transverse process of C7.
+Shoulder|0|1|Deltoid|Clavicular part of deltoid+Acromial part of deltoid+Scapular spinal part of deltoid|Clavicular part of deltoid.o;Acromial part of deltoid.o;Scapular spinal part of deltoid.o|Deltoid.e|Lateral clavicle, acromion and scapular spine.|Deltoid tuberosity on the lateral humerus.
+Shoulder|1|0|Supraspinatus||o|e|Supraspinous fossa of the scapula.|Superior facet of the greater tubercle of the humerus.
+Shoulder|1|0|Infraspinatus||o|e|Infraspinous fossa of the scapula.|Middle facet of the greater tubercle of the humerus.
+Shoulder|1|0|Teres minor||o|e|Upper lateral scapular border.|Inferior facet of the greater tubercle of the humerus.
+Shoulder|1|0|Teres major||o|168 18 1323|Posterior surface of the inferior angle of the scapula.|Medial lip of the intertubercular groove of the humerus.
+Shoulder|2|2|Subscapularis||o|e|Subscapular fossa on the costal side of the scapula.|Lesser tubercle of the humerus.
+Chest|0|2|Pectoralis major|Clavicular head of pectoralis major+Sternocostal head of pectoralis major+(Abdominal part of pectoralis major muscle)|Pectoralis major.o;Sternocostal head of pectoralis major.e;(Abdominal part of pectoralis major muscle).o|Pectoralis major.e|Medial clavicle, sternum, upper costal cartilages and external oblique aponeurosis.|Lateral lip of the intertubercular groove of the humerus.
+Chest|1|2|Pectoralis minor||e|o|Ribs 3–5 near their costal cartilages.|Coracoid process of the scapula.
+Chest|1|1|Serratus anterior||e|o|Lateral surfaces of ribs 1–8 or 9.|Costal surface of the medial scapular border.
+Chest|2|2|Subclavius||36 -49 1377|o|First rib at the costochondral junction.|Inferior surface of the middle third of the clavicle.
+Abdominal wall|2|2|Transversus abdominis||o;87 -85 1193;38 68 1034|7 -94 1046;10 -49 849|Lower six costal cartilages, thoracolumbar fascia, iliac crest and lateral inguinal ligament.|Linea alba, pubic crest and pecten pubis.
+Upper arm|0|2|Biceps brachii · long head|Long head of biceps brachii|o|Biceps brachii.e|Supraglenoid tubercle and superior glenoid labrum of the scapula.|Radial tuberosity and forearm fascia via the bicipital aponeurosis.
+Upper arm|0|2|Biceps brachii · short head|Short head of biceps brachii|o|Biceps brachii.e|Tip of the coracoid process of the scapula.|Radial tuberosity and forearm fascia via the bicipital aponeurosis.
+Upper arm|1|2|Brachialis||o|e|Anterior surface of the distal half of the humerus.|Coronoid process and tuberosity of the ulna.
+Upper arm|1|2|Coracobrachialis||o|187 27 1252|Coracoid process of the scapula.|Medial side of the midshaft of the humerus.
+Upper arm|0|0|Triceps brachii · long head|Long head of triceps brachii|o|Triceps brachii.e|Infraglenoid tubercle of the scapula.|Olecranon of the ulna via the triceps tendon.
+Upper arm|0|0|Triceps brachii · lateral head|Lateral head of triceps brachii|o|Triceps brachii.e|Posterior humerus above the radial groove.|Olecranon of the ulna via the triceps tendon.
+Upper arm|1|0|Triceps brachii · medial head|Medial head of triceps brachii|o|Triceps brachii.e|Posterior humerus below the radial groove.|Olecranon of the ulna via the triceps tendon.
+Forearm|0|0|Anconeus||o|e|Lateral epicondyle of the humerus.|Lateral olecranon and proximal posterior ulna.
+Forearm|0|1|Brachioradialis||o|e|Upper lateral supracondylar ridge of the humerus.|Lateral radius just above the styloid process.
+Forearm|0|2|Pronator teres|Superficial head of pronator teres+Deep head of pronator teres|Pronator teres.o;215 29 1078|Pronator teres.e|Medial epicondyle of the humerus and coronoid process of the ulna.|Lateral surface of the middle radius.
+Forearm|2|2|Pronator quadratus||o|e|Distal anterior ulna.|Distal anterior radius.
+Forearm|2|0|Supinator||o;Common extensor tendon.o|e|Lateral epicondyle, adjacent ligaments and supinator crest of the ulna.|Proximal third of the radius.
+Forearm|0|2|Flexor carpi radialis||Common flexor tendon.o|279 -31 833|Medial epicondyle via the common flexor tendon.|Palmar base of the second metacarpal, often with a slip to the third.
+Forearm|0|2|Flexor carpi ulnaris|Humeral head of flexor carpi ulnaris+Ulnar head of flexor carpi ulnaris|Common flexor tendon.o;Ulnar head of flexor carpi ulnaris.o|Flexor carpi ulnaris.e|Medial epicondyle, olecranon and posterior ulna.|Pisiform, continuing via ligaments to the hamate and fifth metacarpal.
+Forearm|1|2|Flexor digitorum superficialis|Humero-ulnar head of flexor digitorum superficialis+Radial head of flexor digitorum superficialis|Common flexor tendon.o;Flexor digitorum superficialis.o;217 29 1068|Flexor digitorum superficialis.e|Medial epicondyle, coronoid process and anterior radius.|Sides of the middle phalanges of fingers 2–5.
+Forearm|2|2|Flexor digitorum profundus||219 31 1052;231 7 964|e|Proximal anterior and medial ulna and interosseous membrane.|Palmar bases of distal phalanges of fingers 2–5.
+Forearm|2|2|Flexor pollicis longus||o1|e|Anterior radius and interosseous membrane.|Palmar base of the distal thumb phalanx.
+Forearm|0|0|Extensor carpi radialis longus||o|e|Lateral supracondylar ridge of the humerus.|Dorsal base of the second metacarpal.
+Forearm|1|0|Extensor carpi radialis brevis||Common extensor tendon.o|e|Lateral epicondyle via the common extensor tendon.|Dorsal base of the third metacarpal.
+Forearm|0|0|Extensor carpi ulnaris|Humeral head of extensor carpi ulnaris+Ulnar head of extensor carpi ulnaris|Common extensor tendon.o;Extensor carpi ulnaris.o|Extensor carpi ulnaris.e|Lateral epicondyle and posterior border of the ulna.|Dorsal base of the fifth metacarpal.
+Forearm|0|0|Extensor digitorum||Common extensor tendon.o|e|Lateral epicondyle via the common extensor tendon.|Extensor expansions of fingers 2–5, continuing to middle and distal phalanges.
+Forearm|2|0|Extensor indicis||o|e|Distal posterior ulna and interosseous membrane.|Extensor expansion of the index finger.
+Forearm|2|0|Extensor pollicis longus||o|e|Posterior ulna and interosseous membrane.|Dorsal base of the distal thumb phalanx.
+Forearm|2|0|Extensor pollicis brevis||o|e|Posterior radius and interosseous membrane.|Dorsal base of the proximal thumb phalanx.
+Forearm|2|0|Abductor pollicis longus||o|e|Posterior radius, ulna and interosseous membrane.|Base of the first metacarpal.
+Hand|0|2|Abductor pollicis brevis||282 -32 851|310 -45 822|Flexor retinaculum, scaphoid and trapezium.|Radial base of the proximal thumb phalanx.
+Hand|1|2|Opponens pollicis||280 -36 839|305 -44 820|Trapezium and flexor retinaculum.|Radial side of the first metacarpal shaft.
+Hand|0|2|Abductor digiti minimi|Abductor digiti minimi of hand|o|e|Pisiform and tendon of flexor carpi ulnaris.|Ulnar base of the proximal little finger phalanx.
+Hand|1|2|Flexor digiti minimi brevis|Flexor digiti minimi of hand|o|e|Hook of hamate and flexor retinaculum.|Ulnar base of the proximal little finger phalanx.
+Medial thigh|1|2|Pectineus||o|e|Pecten pubis on the superior pubic ramus.|Pectineal line of the femur.
+Calf|0|0|Gastrocnemius · medial head|Medial head of gastrocnemius|o|Triceps surae.e|Posterior femur above the medial condyle.|Posterior calcaneus via the Achilles tendon.
+Calf|0|0|Gastrocnemius · lateral head|Lateral head of gastrocnemius|o|Triceps surae.e|Lateral surface of the lateral femoral condyle.|Posterior calcaneus via the Achilles tendon.
+Calf|1|0|Soleus||o|Triceps surae.e|Fibular head and upper shaft, soleal line of the tibia and intervening tendinous arch.|Posterior calcaneus via the Achilles tendon.
+Calf|1|0|Plantaris||o|54 82 32|Lateral supracondylar line of the femur and oblique popliteal ligament.|Posterior calcaneus near the medial margin of the Achilles tendon.
+Calf|2|0|Popliteus||o|e|Lateral femoral condyle and lateral meniscus.|Posterior tibia above the soleal line.
+Calf|2|0|Tibialis posterior||o|56 -5 43;75 -19 37|Posterior tibia and fibula and intervening interosseous membrane.|Navicular tuberosity, with slips to adjacent tarsals and metatarsal bases.
+Calf|2|0|Flexor digitorum longus||o|e|Posterior tibia below the soleal line.|Plantar bases of distal phalanges of toes 2–5.
+Calf|2|0|Flexor hallucis longus||o|e|Distal posterior fibula and interosseous membrane.|Plantar base of the distal phalanx of the great toe.
+Lower leg|0|2|Tibialis anterior||o|e|Lateral tibial condyle, proximal lateral tibia and interosseous membrane.|Medial cuneiform and base of the first metatarsal.
+Lower leg|0|2|Extensor digitorum longus|Extensor digitorum longus+Tendon of extensor digitorum longus|o|e|Lateral tibial condyle, anterior fibula and interosseous membrane.|Extensor expansions to middle and distal phalanges of toes 2–5.
+Lower leg|1|2|Extensor hallucis longus||o|e|Middle anterior fibula and interosseous membrane.|Dorsal base of the distal great toe phalanx.
+Lower leg|0|1|Fibularis longus||o|77 -24 31|Head and proximal lateral shaft of the fibula.|Plantar base of the first metatarsal and medial cuneiform.
+Lower leg|1|1|Fibularis brevis||o|e|Lower lateral fibular shaft.|Tuberosity at the base of the fifth metatarsal.
+Lower leg|1|2|Fibularis tertius||o|e|Distal anterior fibula and interosseous membrane.|Dorsal base of the fifth metatarsal.
+Foot|0|4|Abductor hallucis||o|e|Medial calcaneal tubercle, flexor retinaculum and plantar aponeurosis.|Medial base of the proximal great toe phalanx.
+Foot|0|4|Abductor digiti minimi · foot|Abductor digiti minimi of foot|82 61 18|e|Calcaneal tuberosity and plantar aponeurosis.|Lateral base of the proximal fifth toe phalanx.
+Foot|0|4|Flexor digitorum brevis||o|e|Medial calcaneal tubercle and plantar aponeurosis.|Middle phalanges of toes 2–5.
+Foot|1|4|Quadratus plantae||69 45 23;95 39 23|92 -11 22|Medial and lateral plantar surfaces of the calcaneus.|Flexor digitorum longus tendon.
+Foot|0|5|Extensor digitorum brevis||Extensor hallucis brevis.o|e|Superolateral calcaneus.|Extensor digitorum longus tendons of toes 2–4.
+Foot|0|5|Extensor hallucis brevis||o|72 -88 28|Superolateral calcaneus.|Dorsal base of the proximal great toe phalanx.
+Neck|0|1|Sternocleidomastoid||o|e|Manubrium and medial clavicle.|Mastoid process and lateral superior nuchal line.
+Neck|1|0|Splenius capitis||5 90 1392;5 70 1464|52 35 1568|Lower nuchal ligament and spinous processes of C7–T3 or T4.|Mastoid process and lateral superior nuchal line.
+Neck|1|0|Splenius cervicis|Splenius colli|4 98 1316;4 94 1384|e|Spinous processes of T3–T6.|Transverse processes of the upper cervical vertebrae.
+Neck|2|0|Rectus capitis posterior major|Rectus posterior major capitis|e|o|Spinous process of C2.|Lateral inferior nuchal line of the occipital bone.
+Neck|2|0|Rectus capitis posterior minor|Rectus posterior minor capitis|e|o|Posterior tubercle of C1.|Medial inferior nuchal line of the occipital bone.
+Neck|2|0|Obliquus capitis inferior|Obliquus inferior capitis|e|o|Spinous process of C2.|Transverse process of C1.
+Neck|2|0|Obliquus capitis superior|Obliquus superior capitis|38 20 1541|o|Transverse process of C1.|Occiput between the superior and inferior nuchal lines.
+Neck|2|1|Anterior scalene|Scalenus anterior|e|o|Anterior tubercles of transverse processes C3–C6.|Scalene tubercle of the first rib.
+Neck|2|1|Middle scalene|Scalenus medius|e;27 19 1517|o|Posterior tubercles of transverse processes C2–C7.|Upper surface of the first rib behind the subclavian artery groove.
+Neck|2|1|Posterior scalene|Scalenus posterior|e;31 25 1452|67 32 1426|Posterior tubercles of lower cervical transverse processes.|Outer surface of the second rib.
+Neck|0|2|Sternohyoid||o|e|Posterior manubrium and medial clavicle.|Lower border of the hyoid body.
+Neck|0|2|Omohyoid||o|e|Upper border of the scapula near the suprascapular notch.|Lower border of the hyoid via two bellies and an intermediate tendon.
+Neck|1|2|Thyrohyoid||e|o|Oblique line of the thyroid cartilage.|Lower border of the hyoid body and greater horn.
+Head|0|1|Temporalis||o|e|Temporal fossa and deep temporal fascia.|Coronoid process and anterior border of the mandibular ramus.
+Head|0|1|Masseter|Superficial part of masseter+Deep part of masseter|Masseter.o|Masseter.e|Zygomatic arch and adjacent zygomatic bone.|Lateral ramus and angle of the mandible.
+Head|2|1|Medial pterygoid||o|e|Medial surface of the lateral pterygoid plate and maxillary tuberosity.|Inner mandibular angle and ramus.
+Head|1|1|Lateral pterygoid|Superior head of lateral pterygoid+Inferior head of lateral pterygoid|Lateral pterygoid.o;27 -30 1581|42 -10 1566|Greater wing of the sphenoid and lateral pterygoid plate.|Pterygoid fovea on the mandibular neck and the jaw joint capsule and disc.
+Face|0|2|Frontalis||33 -57 1660|o|Epicranial aponeurosis.|Skin of the forehead and eyebrows.
+Head|0|0|Occipitalis||o|37 92 1613|Lateral superior nuchal line and adjacent mastoid region.|Epicranial aponeurosis.
+Face|0|2|Orbicularis oculi|Orbital part of orbicularis oculi+Palpebral part of orbicularis oculi|Orbital part of orbicularis oculi.o|46 -68 1592;37 -78 1577|Medial orbital margin, lacrimal bone and medial palpebral ligament.|Skin around the orbit and lateral palpebral raphe.
+Face|0|2|Orbicularis oris||o;7 -87 1548;29 -71 1531|6 -93 1537;6 -92 1522|Maxilla, mandible and blending fibres at the corners of the mouth.|Skin and mucosa of the lips.
+Face|0|2|Zygomaticus major||o|28 -74 1529|Lateral surface of the zygomatic bone.|Modiolus at the corner of the mouth.
+Face|0|2|Zygomaticus minor||o|16 -83 1549|Anterior zygomatic bone.|Skin and muscle of the upper lip.
+Face|0|2|Depressor anguli oris||o|27 -74 1525|Oblique line of the mandible.|Modiolus at the corner of the mouth.
+Face|0|2|Levator labii superioris||o|15 -85 1547|Infraorbital margin of the maxilla.|Upper lip.
+Face|0|2|Mentalis||5 -79 1514|o|Incisive fossa of the mandible.|Skin of the chin.
+Forearm|0|2|Palmaris longus||Common flexor tendon.o|261 -44 803|Medial humeral epicondyle via the common flexor tendon.|Flexor retinaculum and palmar aponeurosis.
+Forearm|0|0|Extensor digiti minimi||Common extensor tendon.o|236 -41 774|Lateral epicondyle via the common extensor tendon.|Extensor expansion of the little finger.
+Hand|1|2|Opponens digiti minimi|Opponens digiti minimi muscle of hand|o|240 -38 801|Hook of hamate and flexor retinaculum.|Ulnar border of the fifth metacarpal.
+Hand|0|2|Flexor pollicis brevis|Superficial head of flexor pollicis brevis+Deep head of flexor pollicis brevis|Deep head of flexor pollicis brevis.o0;279 -42 845|311 -46 817|Flexor retinaculum and trapezium, with a deep head from the trapezoid and capitate.|Radial base of the proximal thumb phalanx via a sesamoid.
+Hand|2|2|Adductor pollicis|Oblique head of adductor pollicis+Transverse head of adductor pollicis|Adductor pollicis.e0;270 -29 799|Adductor pollicis.e1|Capitate, bases of second and third metacarpals and shaft of the third.|Ulnar base of the proximal thumb phalanx.
+Hand|2|0|Dorsal interossei · hand|Dorsal interossei muscles of hand|o|295 -39 765;280 -39 765;270 -39 765;251 -40 770|Facing surfaces of adjacent metacarpal shafts.|Bases of proximal phalanges and extensor expansions of fingers 2–4.
+Hand|1|2|Lumbricals · hand|Lumbrical muscles of hand|239 -41 800;261 -41 809;281 -41 805;303 -37 795|240 -51 752;261 -52 747;285 -54 737;306 -48 750|Flexor digitorum profundus tendons in the palm.|Radial side of the extensor expansions of fingers 2–5.
+Foot|1|4|Flexor hallucis brevis|Lateral head of flexor hallucis brevis+Medial head of flexor hallucis brevis|o|e;Medial head of flexor hallucis brevis.e|Plantar cuboid and lateral cuneiform, with fibres from tibialis posterior.|Both sides of the proximal great toe phalanx via the sesamoids.
+Foot|1|4|Flexor digiti minimi brevis · foot|Flexor digiti minimi of foot|109 4 25|e|Base of the fifth metatarsal and sheath of fibularis longus.|Lateral base of the proximal fifth toe phalanx.
+Foot|2|4|Adductor hallucis|Oblique head of adductor hallucis+Transverse head of adductor hallucis|o;Transverse head of adductor hallucis.e|e;Transverse head of adductor hallucis.o|Metatarsal bases 2–4, plantar ligaments of the lateral toe joints and deep transverse metatarsal ligament.|Lateral base of the proximal great toe phalanx.
+Foot|2|4|Plantar interossei|Plantar interossei muscles|o|e|Medial surfaces of metatarsals 3–5.|Medial bases of the proximal phalanges of toes 3–5.
+Foot|2|5|Dorsal interossei · foot|Dorsal interossei muscles of foot|83 -52 43;94 -40 42;108 -37 37;119 -29 30|88 -83 24;97 -84 20;110 -78 23;125 -67 19|Facing surfaces of adjacent metatarsals.|Both sides of the second proximal phalanx and lateral sides of the third and fourth.
+Upper back|2|0|Spinalis thoracis||6 67 1050;4 81 1145|4 85 1408;5 96 1352;5 95 1292|Spinous processes of the lower thoracic and upper lumbar vertebrae.|Spinous processes of upper and middle thoracic vertebrae.
+Upper back|2|0|Semispinalis thoracis||32 65 1168;34 87 1264|5 79 1428;4 93 1380|Transverse processes of T6–T10.|Spinous processes of upper thoracic and lower cervical vertebrae.
+Neck|2|0|Cervical multifidus|Multifidus colli|21 26 1458;19 25 1491|4 50 1513;6 51 1486|Articular processes of the lower cervical vertebrae.|Spinous processes two to four levels above.
+Neck|2|0|Longissimus capitis||30 53 1422;23 34 1471|54 29 1567|Upper thoracic transverse processes and lower cervical articular processes.|Mastoid process of the temporal bone.
+Calf|1|0|Achilles tendon|Calcaneal tendon|72 79 211;103 81 230;83 69 143|Triceps surae.e|Converging aponeuroses of gastrocnemius and soleus.|Posterior surface of the calcaneal tuberosity.

@@ -1,0 +1,78 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Full body • Anatomy Atlas</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#edf3f6;background:#101720;font:14px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--line:#293440;--soft:#a4b2bf;--mint:#66e1cf}header,button,.row,.bar,label{display:flex;align-items:center;gap:9px}
+header{height:66px;padding:0 26px;border-bottom:1px solid var(--line);font-size:17px;letter-spacing:-.4px}header b{font-weight:620}header span{margin-left:14px;padding-left:22px;border-left:1px solid #37434f;color:var(--soft);font-size:15px;letter-spacing:0}svg{width:18px;height:18px;flex:none}header>svg{width:32px;height:36px;color:var(--mint)}
+button,input{color:inherit;font:inherit;background:none;border:none}button{cursor:pointer;justify-content:center;border-radius:8px;padding:9px 12px;font-size:13px;font-weight:500;white-space:nowrap}button:hover,button.on{background:#293744;color:white}button.on{color:var(--mint);background:#183737}button:disabled{opacity:.4;cursor:default}button:focus-visible,input:focus-visible{outline:2px solid var(--mint)}.border,label{border:1px solid #35414e;border-radius:9px}main{display:grid;grid-template-columns:1fr clamp(325px,26vw,390px);height:calc(100dvh - 66px)}
+#stage{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 43%,#2b3947,#18222e 53%,#101822 90%)}
+canvas{position:absolute;inset:0;touch-action:none;cursor:grab}
+.panel,.bar{background:#131d28ed;border:1px solid #34414e;border-radius:13px;position:absolute;box-shadow:0 6px 24px #03080f28}
+.panel{top:24px;left:24px;width:164px;padding:7px}
+h3,.cap{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;font-weight:620;color:var(--soft);margin:0}h3{display:flex;align-items:center;gap:9px;margin:9px 10px 12px}.panel button{width:100%;justify-content:start;gap:12px;padding:11px;color:#cad4de}.panel button.on{color:var(--mint)}.panel button.on:after{content:"";width:6px;height:6px;border-radius:5px;background:currentColor;margin-left:auto}.panel button svg{width:20px;height:20px}
+.bar{bottom:22px;padding:5px;gap:2px}.bar button{color:#b4c1cf}.bar .on{color:var(--mint)}#views{left:50%;transform:translateX(-50%)}#zoom{right:22px;flex-direction:column}#zoom button{padding:9px}#tag,#tip{position:absolute;pointer-events:none;font-size:12px;white-space:nowrap;background:#102329ed;color:#9cf4e5;border:1px solid #417470;padding:8px 11px;border-radius:7px}#tag:before{content:"";position:absolute;top:50%;width:var(--arm);right:100%;height:1px;background:var(--mint)}#tag:after{content:"";position:absolute;top:calc(50% - 4px);right:calc(100% + var(--arm));width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px #66e1cf66}#tip{color:white;background:#101720;border-color:#435160}
+aside{border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0;overflow:auto;scrollbar-color:#374653 transparent}
+section{padding:25px 24px;border-bottom:1px solid var(--line)}
+h1{font-weight:550;letter-spacing:-.8px;font-size:26px;margin:12px 0 6px;line-height:1.16}small{font-size:13px;color:var(--soft)}h2{font-weight:550;font-size:14px;margin:21px 0 5px;display:flex;align-items:center;gap:9px}h2:before,.dot{content:"";display:inline-block;border-radius:50%;width:8px;height:8px;background:var(--mint);flex:none}h2+h2:before,h2:last-of-type:before{background:#f4ae78}p{color:#becad5;line-height:1.55;margin:0;font-size:14px}.row{margin-top:20px}.row button{flex:1}.mint{color:var(--mint)}#index{display:flex;flex-direction:column;padding:20px 18px 0;flex:auto;min-height:210px;border:0}label{padding:9px 12px;margin:15px 4px 9px;color:var(--soft)}input{width:100%;outline:none;font-size:14px}input::placeholder{color:#8b9aaa}
+#list{overflow:auto;flex:1;scrollbar-width:thin;scrollbar-color:#354454 transparent;padding-bottom:12px}#list button{width:100%;justify-content:start;font-size:14px;text-align:left;padding:11px;white-space:normal}#list .dot{background:#d78374}#list .on .dot{background:var(--mint)}#list svg{margin-left:auto;width:15px;color:var(--soft)}#list .off{color:#94a1b1}#list .off .dot{background:none;border:1px solid #768491}
+dialog{max-width:min(470px,95vw);background:#17222e;border:1px solid #43505c;border-radius:18px;padding:24px;color:white}dialog::backdrop{background:#050a11ab}dialog p{margin:14px 0}a{color:var(--mint)}[hidden]{display:none!important}#hint{position:absolute;bottom:84px;left:50%;transform:translateX(-50%);color:#acbccc;font-size:12px;white-space:nowrap;pointer-events:none}
+@media(max-width:1050px){.panel{left:10px;top:10px;width:137px}.panel button{gap:6px;padding:9px 4px}.bar button{padding:9px}#zoom{right:10px}#tag{display:none}}
+@media(max-width:820px),(max-height:610px){.panel{width:auto}.panel span,.panel h3,.panel button.on:after,#hint{display:none}.panel button{padding:8px}#views button{font-size:12px;padding:8px}#zoom{bottom:77px}}
+@media(max-width:720px){header{height:50px;padding:0 12px;font-size:15px}header span,#reset span{display:none}main{display:flex;flex-direction:column;height:calc(100dvh - 50px)}#stage{flex:none;height:53%}aside{border-left:0;border-top:1px solid var(--line);display:block}section{padding:16px 18px}h1{font-size:22px;margin:7px 0 3px}h2{margin-top:14px}#index{height:350px}#views{bottom:8px}#zoom{bottom:65px}#zoom button{padding:6px}.row{margin-top:14px}}
+#tag.left:before{right:auto;left:100%}#tag.left:after{right:auto;left:calc(100% + var(--arm))}
+@media(max-width:820px) and (min-height:550px){.panel button{flex-direction:column;font-size:10px;padding:6px 2px;gap:3px}.panel span{display:block}.panel{padding:4px}.panel button:nth-of-type(2) span{font-size:9px}}
+#region{background:#192430;color:#e8f2fa;border:1px solid #35414e;border-radius:8px;padding:8px 12px;font:500 14px -apple-system,BlinkMacSystemFont,sans-serif;margin-left:15px;max-width:35vw}
+#pins{position:absolute;inset:0;pointer-events:none}
+.pin{position:absolute;width:11px;height:11px;border-radius:50%;border:1.6px solid white;background:var(--site);box-shadow:0 0 0 1.5px #121c2de0,0 1px 5px #0009;transform:translate(-50%,-50%)}
+.pin.approx{background:#121b28bb;border:3px solid var(--site);width:12px;height:12px;box-shadow:0 0 0 1px #0d131f}
+.origin{--site:#428aff}.insertion{--site:#ffbc27}
+.site{color:#f0f4fa;font-size:14px;font-weight:600;padding:4px 5px;margin:13px 0 3px -5px}
+.site:before{content:'';width:10px;height:10px;border-radius:50%;background:var(--site);box-shadow:0 0 0 1px #ffffff55}
+.site.estimated:before{box-sizing:border-box;background:transparent;border:2px solid var(--site);box-shadow:none}.site svg{color:#93a4b6;width:15px}.site:hover svg{color:white}
+#detail .note{font-size:12px;line-height:1.45;color:#a9bacc;display:block;margin-top:12px}
+#sites{position:absolute;right:20px;top:24px;padding:10px 13px;background:#131d28ed}
+#sites.on{color:white}#sites:before{content:'';width:12px;height:12px;border-radius:50%;background:linear-gradient(90deg,#428aff 50%,#ffbc27 50%)}
+#sites:not(.on){opacity:.72;filter:grayscale(1)}
+@media(max-width:820px){#sites{top:12px;right:10px;padding:8px;font-size:12px}#region{max-width:30vw;margin-left:0;padding:6px}header{gap:5px}.pin{width:9px;height:9px}.pin.approx{width:10px;height:10px;border-width:2px}#reset{font-size:0;gap:0;padding:7px}#about{padding:7px}}
+@media(max-width:385px){header b{font-size:12px}header>svg{width:22px}}
+#detail{padding:19px 20px;flex:none}#detail h1{margin:7px 0 3px;font-size:24px}
+#motion{margin:15px 0 14px}#motion p{font-size:13px;line-height:1.42;margin:9px 0}
+.controls,.tabs{display:flex;align-items:center;gap:6px}
+.controls select,.controls button{min-width:0;height:36px;font-size:13px}
+.controls select{flex:1;padding:0 7px;border-radius:8px;background:#192632;color:#edf4fa;border:1px solid #354757}
+.controls button{padding:8px 10px}#play{background:var(--mint);color:#0f2528;font-weight:600}#play:hover{background:#94efdf}
+#timeline{width:100%;margin:4px 0;accent-color:var(--mint);cursor:pointer}
+.tabs{border-bottom:1px solid #30404c;gap:0}
+.tabs button{flex:1;font-weight:500;padding:10px 0;color:#b2c0cb;border-radius:0;border-bottom:2px solid transparent}
+.tabs button[aria-pressed=true]{color:var(--mint);border-color:var(--mint)}
+#detail .row{margin-top:13px;gap:5px}#detail .row button{padding:8px;gap:6px}
+.advice{margin-top:10px;padding-right:5px}
+.advice p,.advice li,.advice small{font-size:13px;line-height:1.5}.advice .warning{color:#ffcf88;margin:8px 0}
+.advice ol{padding-left:20px;margin-bottom:9px}.advice li{padding-left:2px;margin-bottom:10px;color:#cad5df}.advice li::marker{color:var(--mint)}.advice b{display:block;color:white;font-weight:550}
+#detail .note{margin-top:8px}#index{padding-top:14px;min-height:185px}#index label{margin-top:10px}
+#demo{position:absolute;top:18px;left:50%;transform:translateX(-50%);color:#c3dbdf;font-size:12px;border:1px solid #394b55;background:#111c27e8;padding:7px 12px;border-radius:20px;white-space:nowrap;pointer-events:none}
+@media(max-width:1050px){#demo{top:auto;bottom:79px;font-size:11px}}
+@media(max-width:720px){#detail{padding:13px 16px}#detail h1{font-size:21px}#motion{margin:10px 0}.advice{max-height:none}#demo{display:none}#motion p{margin:5px 0}.tabs button{padding:8px 0}}
+#index{flex:1 0 240px}#index:focus-within{min-height:300px}
+#detail .tabs{position:sticky;top:0;z-index:1;background:#101720}
+@media(max-width:720px){#index{height:350px}}
+
+#guide{font-weight:600;line-height:1.4;flex:1;color:var(--mint);font-size:14px}
+#cue{font-size:13px;line-height:1.45;color:#ffdb8a;padding:6px 0}
+#motion:has(#guide:not([hidden])) p{display:none}
+.advice .showGuide{margin-top:7px;padding:6px 10px;color:var(--mint);font-size:12px}
+.advice .showGuide:before{content:'▶';font-size:9px}
+.advice li{margin-bottom:17px}
+#detail:has(#guide:not([hidden])) #motion{position:sticky;top:0;background:#101720;z-index:3}
+@media(max-width:720px){#guide{font-size:13px}}
+</style>
+<header><svg viewBox="0 0 32 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10 16 3l13 7-13 7zM3 17l13 7 13-7M3 24l13 7 13-7"/></svg><b>Anatomy Atlas</b><select id="region" aria-label="Frame body region"></select><button id="reset" style="margin-left:auto" class="border" aria-label="Reset atlas"><i data-i="reset"></i>Reset</button><button id="about" aria-label="Help and sources"><i data-i="info"></i></button></header>
+<main><div id="stage"><canvas aria-label="Rotatable anatomy model"></canvas><div id="pins"></div><div id="tag" hidden></div><div id="tip" hidden></div><div class="panel" id="layers"><h3><i data-i="layers"></i>Layers</h3></div>
+<button id="sites" class="border on" aria-pressed="true" title="Toggle attachment sites">Attachments</button><div id="demo" hidden>Movement study</div><div id="hint">Drag to rotate　·　Scroll to zoom　·　Click to inspect</div>
+<div class="bar" id="views"></div><div class="bar" id="zoom"><button id="plus" aria-label="Zoom in"><i data-i="plus"></i></button><button id="fit" aria-label="Fit view"><i data-i="fit"></i></button><button id="minus" aria-label="Zoom out"><i data-i="minus"></i></button></div></div>
+<aside><section id="detail"></section><section id="index"><div class="cap" style="margin:0 5px">Structure index <span id="count" style="float:right"></span></div><label><i data-i="search"></i><input type="search" aria-label="Find a muscle" placeholder="Find a muscle…"></label><div id="list"></div></section></aside></main>
+<dialog><button style="float:right" id="close">Close</button><h1>Explore the atlas</h1><p>Drag to rotate. Scroll or pinch to zoom. Right-drag or use two fingers to pan. Click either side to inspect a structure. The index reveals hidden structures and centres them in view.</p><p>Each depth removes a group of structures from both sides. These are viewing presets for the whole body. Local depth varies. Hide removes one side. Isolate keeps the bones for orientation.</p><p>Educational overview of selected anatomy. Blue shows origins and gold shows insertions. Coloured surfaces are atlas footprints. Hollow rings are approximate landmarks, including soft-tissue attachments. Click an attachment heading to centre it. Markers stay visible through tissue, so rotate the view to judge depth. Some broad or shared attachments are represented by selected sites only. Some fascia, tendons and neighbouring structures are omitted.</p>
+<p>Mesh adapted from <a href="https://github.com/Z-Anatomy/Models-of-human-anatomy">Z-Anatomy</a> by Gauthier Kervyn and contributors, based on BodyParts3D by Kousaku Okubo, Database Center for Life Science. Selected, regrouped, mirrored, quantised and recoloured. Anatomical left muscle geometry and attachment surfaces are reflected for the right side. BodyParts3D · <a href="https://creativecommons.org/licenses/by-sa/2.1/jp/">CC BY-SA 2.1 Japan</a>. Z-Anatomy and adapted model under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+<p>Select Play to isolate a movement. Drag the slider to inspect the start and end positions, or press Stop to restore the atlas. Clips illustrate selected actions with simplified joint axes and soft tissue motion. They do not prescribe exercise ranges. Some muscles work together or stabilise a joint.</p><p>Choose Show stretch or Show contact below a care technique. A gold arrow traces the surface stroke or shows light inward contact for a hold. The white dot travels in the suggested direction. The path resets without a return stroke. The diagram is a regional illustration, not a pressure measurement. Stretch studies show the main joint movement. Use written instructions for supports, setup and timing. Care suggestions are for general comfort. Deep structures may use nearby muscle groups. Seek individual guidance for injuries, persistent pain or medical conditions. A newly painful, swollen limb needs urgent assessment. Do not massage it.</p>
+<p>The independent application and original care instructions are free for noncommercial use. Commercial use requires prior written permission. The model remains available under its own commercial-use terms. Three.js uses the MIT licence. Full notices are included at the end of the HTML source.</p>
+<p>Care references · <a href="https://www.plymouthhospitals.nhs.uk/display-pil/pil-upper-limb-care-8098/">Upper limb</a> · <a href="https://www.cuh.nhs.uk/patient-information/stretches-for-the-hip/">Hip</a> · <a href="https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/">NHS stretches</a> · <a href="https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/stretching/art-20546848">General mobility</a> · <a href="https://www.berkshirehealthcare.nhs.uk/advice/mid-back-pain">Back</a> · <a href="https://www.chelwest.nhs.uk/your-visit/patient-leaflets/medicine-services/neck-pain">Neck</a> · <a href="https://www.uhliverpool.nhs.uk/patients-and-visitors/patient-leaflets/temporomandibular-joint-exercises-pif-370-v6pdf">Jaw</a> · <a href="https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know">Massage safety</a> · <a href="https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/">Blood clots</a></p>
+<p>Actions and attachment references from TeachMeAnatomy and Kenhub</p><p id="refs"></p></dialog>
+<script>/*bundle*/</script></html>

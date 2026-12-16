@@ -1,0 +1,45 @@
+# Publish only the files deliberately included below. Add new paths explicitly.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/THIRD_PARTY_NOTICES.txt
+!/Anatomy Atlas.html
+!/atlas-source/
+!/atlas-source/README.md
+!/atlas-source/actions.js
+!/atlas-source/audit.py
+!/atlas-source/build.mjs
+!/atlas-source/care.js
+!/atlas-source/care.test.mjs
+!/atlas-source/extended.txt
+!/atlas-source/extra.json
+!/atlas-source/extract.py
+!/atlas-source/markers.js
+!/atlas-source/massage.js
+!/atlas-source/mesh.bin
+!/atlas-source/mesh.json
+!/atlas-source/muscles.js
+!/atlas-source/pack.py
+!/atlas-source/package.json
+!/atlas-source/package-lock.json
+!/atlas-source/rig.js
+!/atlas-source/rig.test.mjs
+!/atlas-source/sites.json
+!/atlas-source/sites.txt
+!/atlas-source/stretches.js
+!/atlas-source/template.html
+!/atlas-source/test.mjs
+!/atlas-source/viewer.js
+
+# Local tooling, source archives and diagnostics stay outside the release.
+node_modules/
+.venv/
+__pycache__/
+*.blend*
+*.npz
+*.zip
+*.log
+*.png
+.env*
+.DS_Store

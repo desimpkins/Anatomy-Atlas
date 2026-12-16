@@ -1,0 +1,34 @@
+Gluteus maximus|o;31 86 921@1Sacrum;7 81 856@1Coccyx|e;132 37 790@4Iliotibial tract.l
+Gluteus medius|o|e
+Gluteus minimus|o|138 4 847@1Femur.l
+Piriformis|o|e
+Superior gemellus|o|Trochanteric insertion.e
+Obturator internus|o|Trochanteric insertion.e
+Inferior gemellus|o|Trochanteric insertion.e
+Quadratus femoris|o|e
+Tensor fasciae latae|o|143 -21 819@4Iliotibial tract.l
+Long head of biceps femoris|o|Biceps femoris.e
+Short head of biceps femoris|e|Biceps femoris.e
+Semitendinosus|o|e
+Semimembranosus|o|e
+Adductor magnus|o;53 36 801@1Hip bone.l|e
+Gracilis|o|e
+Vastus lateralis|o|Quadriceps femoris.e;Patellar ligament.e
+Vastus medialis|o|Quadriceps femoris.e;Patellar ligament.e
+Vastus intermedius|o|Quadriceps femoris.e;Patellar ligament.e
+Rectus femoris|o|Quadriceps femoris.e;Patellar ligament.e
+Sartorius|o|e
+Adductor longus|o|e
+Adductor brevis|20 -34 833@1Hip bone.l|93 5 737@1Femur.l;92 5 682@1Femur.l
+Obturator externus|o|121 29 839@1Femur.l
+Iliacus|o|Iliopsoas.e
+Psoas major|16 13 1141@1Vertebra T12;20 9 1100@1Vertebra L1;21 4 1062@1Vertebra L2;23 3 1033@1Vertebra L3;25 5 996@1Vertebra L4;28 14 976@1Vertebra L5|Iliopsoas.e
+Quadratus lumborum|48 62 964@1Hip bone.l;39 43 972@1Vertebra L5|59 58 1141@1Twelfth rib.l;35 41 1100@1Vertebra L1;40 39 1071@1Vertebra L2;40 35 1043@1Vertebra L3;42 37 1016@1Vertebra L4
+Iliocostalis lumborum|Erector spinae.o;19 84 923@1Sacrum|61 64 1134@1Twelfth rib.l;73 78 1169@1Eleventh rib.l;85 89 1199@1Tenth rib.l;97 93 1233@1Ninth rib.l;99 93 1260@1Eighth rib.l;92 89 1294@1Seventh rib.l
+Longissimus thoracis|Erector spinae.o;15 81 933@1Sacrum;24 43 1043@1Vertebra L3|e3-26
+Multifidus lumborum|17 79 954@1Sacrum;39 76 974@1Hip bone.l;26 44 1002@1Vertebra L4;23 45 1039@1Vertebra L3;23 50 1071@1Vertebra L2|4 59 1032@1Vertebra L3;4 60 1059@1Vertebra L2;4 65 1090@1Vertebra L1;4 70 1122@1Vertebra T12;5 70 1152@1Vertebra T11
+Latissimus dorsi|o;6 97 1250@1Vertebra T7;7 95 1185@1Vertebra T10;5 81 1125@1Vertebra T12;8 77 1042@1Vertebra L3;16 83 968@1Sacrum|179 20 1322@1Humerus.l
+External abdominal oblique|o0-3;129 29 1147|o4-5;9 -49 858;6 -120 1076
+Internal abdominal oblique|o3;51 -59 903;29 71 1033|o0-2;o4;9 -115 1082;12 -51 856
+Iliotibial tract|130 -4 982@1Hip bone.l|109 3 408@1Tibia.l
+Rectus abdominis|13 -49 848@1Hip bone.l|o
