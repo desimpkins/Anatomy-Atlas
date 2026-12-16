@@ -1,0 +1,41 @@
+name: Publish Anatomy Atlas
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - Anatomy Atlas.html
+      - LICENSE
+      - THIRD_PARTY_NOTICES.txt
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Prepare the standalone viewer and licence notices
+        run: |
+          mkdir _site
+          cp "Anatomy Atlas.html" _site/index.html
+          cp LICENSE THIRD_PARTY_NOTICES.txt _site/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

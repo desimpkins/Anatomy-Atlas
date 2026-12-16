@@ -1,6 +1,9 @@
 # Publish only the files deliberately included below. Add new paths explicitly.
 *
 !/.gitignore
+!/.github/
+!/.github/workflows/
+!/.github/workflows/pages.yml
 !/README.md
 !/LICENSE
 !/THIRD_PARTY_NOTICES.txt

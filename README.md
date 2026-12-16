@@ -1,8 +1,10 @@
 # Anatomy Atlas
 
-Explore the full skeleton and 146 selectable structures in an offline 3D viewer. Click a muscle to see its attachments, watch a joint action, or study a stretch or light-contact technique.
+Explore the full skeleton and 146 selectable structures in an interactive 3D viewer. Click a muscle to see its attachments, watch a joint action, or explore stretches, massage techniques and strengthening exercises.
 
-**[Download Anatomy Atlas.html](./Anatomy%20Atlas.html)** using GitHub’s download button, then open the saved file in a modern browser with WebGL 2 enabled. The model, code and instructions are embedded. No server or account is needed. Reference links open external sites.
+**[Open Anatomy Atlas in your browser](https://desimpkins.github.io/Anatomy-Atlas/)**
+
+For offline use, **[download Anatomy Atlas.html](./Anatomy%20Atlas.html)** using GitHub’s download button, then open the saved file in a modern browser with WebGL 2 enabled. The model, code and instructions are embedded. No server or account is needed. Reference links open external sites.
 
 ## Try it
 
